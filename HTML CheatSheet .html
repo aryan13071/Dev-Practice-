@@ -1,0 +1,153 @@
+
+
+<!DOCTYPE HTML>
+
+<html>
+    <head>
+        <!-- Anything under the head tag will not appear on the browser -->
+        <!-- In head we generally include the metadata , link to the css and js -->
+        <title>HTML Cheatsheet  </title>
+    </head>
+    <body> 
+        <!-- Headings in the Html -->
+        <h1>Heading in the HTML </h1>
+        <h1>H1 Heading </h1>
+        <h2>H2 Heading </h2>
+        <h3>H3 Heading </h3>    
+        <h4>H4 Heading </h4>
+        <h5>H5 Heading </h5>
+        <h6>H6 Heading </h6>
+
+        <h1>Paragraph in the HTML </h1>
+        <p>Paragraph in the HTML </p>
+
+        <p>Use of the anchor tag is there to make the link in the html 
+            <a href = "http://google.com"> Can i be a Googler some day ? </a>
+            <a href="https://youtube.com" target ="_blank"> Can i be a Youtuber some day ? see here the target = "_blank" is req to open on new window  </a>
+        </p>
+
+
+        <!--lists -->
+        <h1>Lists in the HTML </h1>
+        <ul>
+            <li>Unordered List 1 </li>
+            <li>Unordered List 2 </li>
+            <li>Unordered List 3 </li>
+        </ul>
+
+        <ol>
+            <li>Ordered List 1 </li>
+            <li>Ordered List 2 </li>
+            <li>Ordered List 3 </li>
+        </ol>
+
+
+        <!-- tables in the HTML -->
+         <h1>Tables in the HTML </h1>
+         <p>tables have the Thead and the TBody in th THead we have to sepcify the column names
+            and in the Tbody we have to specify the data in the table. The table is created using the table tag and the rows are created using the tr tag 
+            and the columns are created using the td tag. 
+            The th tag is used to create the column names in the table.
+         </p>
+
+         <table>
+            <thead>
+                <tr>
+                    <th>Column 1</th>
+                    <th>Column 2</th>
+                    <th>Column 3</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Data 1</td>
+                    <td>Data 2</td>
+                    <td>Data 3</td>
+                </tr>
+            </tbody>
+         </table>
+
+         <br>
+         <br>
+         <hr>
+
+         <h1>Forms in the HTML </h1>
+            <p>Forms are used to take the input from the user 
+                and send it to the server. 
+                The form tag is used to create the form 
+                and the input tag is used to create the input fields in the form. 
+                The label tag is used to create the label for the input fields in the form. 
+                The button tag is used to create the button in the form.
+                 The action attribute is used to specify the url where the form data will be sent and 
+                 the method attribute is used to specify the method of sending the data. 
+                 The method can be either GET or POST. 
+            </p>
+
+            <br>
+
+            <p>div is block level element and the block lvl ele always appear in the new line 
+                whereas the input tag is the inline element and they always appear in the same line 
+            </p>
+
+            <br>
+
+            <div>
+                <p>
+                    see in form in html there is action tag which is used to specify the url where the form data will be sent
+                    and the methos tag is used to specify the method of sending the data. The method can be either GET or POST.
+                    the label and input tag are used to create the input fields in the form. 
+                    The label tag is used to create the label for the input fields in the form.
+                    and input tag is used to create the input fields in the form. The button tag is used to create the button in the form.
+                    option tag is used to create the options in the select tag. The select tag is used to create the dropdown in the form.
+                </p>
+            </div>
+
+            <form action="/submit_form" method="post">
+                
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name"><br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email"><br><br>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password"><br><br>
+
+                <label for="gender">Gender:</label>
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label><br><br>
+
+                <label for="country">Country:</label>
+                <select id="country" name="country">
+                    <option value="usa">USA</option>
+                    <option value="canada">Canada</option>
+                    <option value="uk">UK</option>
+                    <option value="india">India</option>
+                </select><br><br>
+
+                <input type="submit" value="Submit">
+            </form>
+
+
+
+            <h1>Image Tag is used to display images in the HTML page.</h1>
+            <img src="https://www.w3schools.com/html/pic_trulli.jpg" alt="Trulli" width="500" height="333">
+
+
+
+            <h1>Semantic tags are also there and they are for giving meaning to the HTML elements </h1>
+            <p> see a aside footer tags are also there read about them also </p>
+
+         <div style ="margin-top: 200px;"></div>
+
+
+
+
+
+
+    </body>
+</html>
+
+<!-- This is comment  -->
